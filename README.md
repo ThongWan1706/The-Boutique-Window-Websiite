@@ -1,52 +1,98 @@
-# The Boutique Window — Swee Lee shop website
+<h1>The Boutique Window - Web Companion Site for Swee Lee</h1>
 
-Companion website for The Boutique Window AR app. Accounts are shared with the
-app through Firebase, so members can sign in to both with the same email and password.
+Description of the website write here + how it links to the AR game (replace this sentence)
 
-## Running it
+<h1>Website Links:</h1>
+1. Swee Lee Official Website: https://www.sweelee.com.sg/pages/about?srsltid=AYCX9vJvpRMwJMXe7Uggl7mE1S7AZ3rdQHYKxChESRWBmcx8gAQpQGsh
 
-The site uses Firebase, which only works when the page is opened through a web
-server — **double-clicking `index.html` won't work** (you'll see a blank header and
-"Loading…").
+2. Link of the Github Page: https://github.com/ThongWan1706/The-Boutique-Window-Websiite
 
-- **VS Code:** install the **Live Server** extension, right-click `index.html` →
-  **Open with Live Server**.
-- **GitHub Pages:** works as-is once published.
+3. Link of the Unity AR game: https://github.com/ThongWan1706/The-Boutique-Window
 
-## Folder layout (keep it exactly like this)
+4. Google Firebase link: https://console.firebase.google.com/project/the-boutique-window/overview
 
-```
-index.html
-css/styles.css
-js/config.js        Firebase project settings
-js/firebase.js      Firebase sign-in + database (shared with the AR app)
-js/auth.js          sign in / sign up / profile pages
-js/app.js           shop, cart, checkout
-js/products.js      products, prices, promo codes
-js/email.js         order confirmation emails (EmailJS — see EMAIL-SETUP.md)
-js/hero.js, js/membership.js
-images/logo.png, images/avatars/, images/instruments/
-database.rules.json Firebase security rules (paste into the console)
-```
+<h1>Target Audience & Purpose [similar to Design Process]</h1>
 
-## Firebase setup checklist
+A paragraph for Target Audience and another paragraph for Purpose of the website
 
-1. **Authentication → Sign-in method:** make sure **Email/Password** is enabled
-   (it already is if the AR app's sign-up works).
-2. **Realtime Database → Rules:** replace the rules with the contents of
-   `database.rules.json` and click **Publish**. Without this, anyone can read every
-   player's data.
-3. **Authentication → Settings → Authorized domains:** add your GitHub Pages domain
-   (e.g. `yourname.github.io`) once the site is online. `localhost` is already there.
-4. *(Optional)* **Authentication → Templates:** customise the password-reset email.
+<h1>Features</h1>
 
-## Where data is saved
+The existing features and structure of the pages for The Boutique Window Website includes:
 
-| Path | What | Written by |
-|---|---|---|
-| `players/<uid>` | Player profile: `id, email, playername, birthday, avatarId, promoCodes, cart` | AR app + website |
-| `webProfiles/<uid>/photo` | Profile photo uploaded on the website | website |
-| `orders/<uid>/<orderId>` | Orders placed on the website | website |
+<h2>Existing Features</h2>
 
-Website-only data stays out of `players/<uid>` because the AR app saves that whole
-object at once and would wipe any extra fields.
+Write down something like this for each page [can refer to mine for the AR game]:
+1. Login Page
+
+- Starting at the login page, it includes:
+  - Email textfield which requires the user to enter their email
+  - Password textfield which requires the user to enter their password
+  - A Forget Password button which allows the user to reset their password
+  - A Sign Up button where it allows new users to create account within the AR game
+  - A login button where it allows the user to play the game
+
+<h1>Website Flow</h1>
+
+Describe how the AR game can link to the website (user profile?) [steps of how to interact the website, like a "tutorial" for a game]
+
+<h1>Website Setup</h1>
+
+Describe the steps of how to run the website, briefly explain what each js does
+
+<h1>External Assets</h1>
+
+<h3>3D models & Prefabs</h3>
+
+- Low Poly Instrument Sets: https://assetstore.unity.com/packages/3d/props/low-poly-musical-instruments-196081
+
+- Paintings: https://assetstore.unity.com/packages/package/368242
+
+- Cashier Table: https://sketchfab.com/3d-models/store-cashier-table-f4a287c102db400a85f5ac510d871970
+
+- Cash Register: https://sketchfab.com/3d-models/super-mario-3d-world-nsp-xci-rom-af6911fe5d5541be8ef3f89bac628337
+
+- Flower pot: https://sketchfab.com/3d-models/flowers-in-pink-vase-bc524d74402c4977be4ad4c5fa50e322
+
+- Papers: https://sketchfab.com/3d-models/papers-envelopes-303f54d7a6e84aad9af3f341c2fa4ad7
+
+<h3>Audios</h3>
+
+- Piano: https://pixabay.com/sound-effects/musical-piano-f-508249/ 
+
+- Drums: https://pixabay.com/sound-effects/musical-comedy-drums-259684/
+
+- Violin: https://pixabay.com/sound-effects/musical-violin-phrase-marina-short-99956/
+
+- Guitar: https://pixabay.com/sound-effects/musical-guitar-f-strum-508252/
+
+- Cello:https://pixabay.com/sound-effects/musical-cello-355430/
+  
+- Trumpet: https://pixabay.com/sound-effects/musical-loud-fanfare-trumpet-effect-04-412050/
+  
+- Saxophone: https://pixabay.com/sound-effects/musical-saxophone-410197/
+  
+- BGM: https://pixabay.com/sound-effects/musical-late-jazz-piano-pure-62449/
+  
+- Electric Guitar:https://pixabay.com/sound-effects/musical-017628-strummed-electric-guitar-chords-55201/
+
+<h3>Images & Textures</h3>
+
+- Wooden Floor Texture: https://www.shutterstock.com/image-vector/wood-planks-texture-background-parquet-flooring-435982342?dd_referrer=https%3A%2F%2Fgemini.google.com%2F
+
+- Wall Texture: https://www.istockphoto.com/photo/gray-abstract-texture-for-background-gm454935441-30489318
+
+- Avatar 1 (Man Avatar): https://www.shutterstock.com/image-vector/young-man-listen-music-on-headphones-1643304373
+
+- Avatar 2 (Woman Avatar): https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4wqkPxkdERpr77_j6TXQC759MS9d6iRHZMQKWrUrmd4IcJyhVK0oH1d0&s=10
+
+- Avatar 3 (Dog Avatar): https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbd3_A7DR-RoHFWFXB2UImuNRzHf4CwIZFta15HN5O7Qqs9OU-zCavfHow&s=10
+
+- Swee Lee poster: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2bVjrPVEy1-ZQewAyvgjrbQfaRs-ykQdDpeXrQL2DUJz6UXz6fSX-ZqE-&s=10
+
+<h3>VFXs</h3>
+
+- Music Notes VFXs: https://assetstore.unity.com/packages/package/105933
+  
+
+
+
